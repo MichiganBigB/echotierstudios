@@ -1,6 +1,6 @@
 # TRF — Tips & Tricks
 
-Living production handbook for The Rhythm Foundation, EchoTierStudios. Established 2026-11-27.
+Living production handbook for The Rhythm Federation, EchoTierStudios. Established 2026-11-27.
 
 ## Musical foundations
 Rhythm, intervals, scales, chords, harmony and temperament. Develop motifs from notes, scales and arpeggios into chords and progressions. Explore Dorian funk, Phrygian metal, Mixolydian ska, extended chords, modal interchange and smooth voice leading.
